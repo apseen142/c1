@@ -1,2 +1,2 @@
-# c1
+#include<stdio.h>
 program add two numbers
